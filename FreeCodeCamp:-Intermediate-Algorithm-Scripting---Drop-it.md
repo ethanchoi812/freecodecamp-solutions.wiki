@@ -30,23 +30,15 @@ Here are some helpful links:
     // Drop them elements.
 
       var result = [];
-
       var filtered = arr.filter(func);
-
       var a = arr.indexOf(filtered[0]);
 
       if (a !== -1){
-
-         result = arr.slice(a);
-  
+         result = arr.slice(a);  
       } else{
-
         result = [];
-
       }
-
       return result;
-
     }
 
-   dropElements([1, 2, 3, 4], function(n) {return n > 5;});
+    dropElements([1, 2, 3, 4], function(n) {return n > 5;});
