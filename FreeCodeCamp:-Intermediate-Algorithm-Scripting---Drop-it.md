@@ -26,28 +26,27 @@ Here are some helpful links:
 3. Create a new array from the original array, starting with the first element that fulfil `func`.
 
 ## Solution
-`function dropElements(arr, func) {`
+   `function dropElements(arr, func) {`
+   `// Drop them elements.`
 
-  `// Drop them elements.`
+     `var result = [];`
 
-  `var result = [];`
+     `var filtered = arr.filter(func);`
 
-  `var filtered = arr.filter(func);`
+     `var a = arr.indexOf(filtered[0]);`
 
-  `var a = arr.indexOf(filtered[0]);`
+     `if (a !== -1){`
 
-  `if (a !== -1){`
-
-  `result = arr.slice(a);`
+        `result = arr.slice(a);`
   
-  `} else{`
+     `} else{`
 
-    `result = [];`
+       `result = [];`
 
-  `}`
+     `}`
 
-  `return result;`
+     `return result;`
 
-`}`
+   `}`
 
 `dropElements([1, 2, 3, 4], function(n) {return n > 5;});`
