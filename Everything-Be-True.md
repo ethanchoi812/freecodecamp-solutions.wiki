@@ -15,7 +15,7 @@ http://clubmate.fi/javascript-manipulating-objects-with-object-keys/
 
 ##Solution
 
-   function truthCheck(collection, pre) {
+      function truthCheck(collection, pre) {
   
      //create function to check for pre
      function check(n){
@@ -43,4 +43,4 @@ http://clubmate.fi/javascript-manipulating-objects-with-object-keys/
      } 
    }
 
-   truthCheck([{"user": "Tinky-Winky", "sex": "male"}, {"user": "Dipsy", "sex": "male"}, {"user": "Laa-Laa", "sex": "female"}, {"user": "Po", "sex": "female"}], "sex");
+      truthCheck([{"user": "Tinky-Winky", "sex": "male"}, {"user": "Dipsy", "sex": "male"}, {"user": "Laa-Laa", "sex": "female"}, {"user": "Po", "sex": "female"}], "sex");
