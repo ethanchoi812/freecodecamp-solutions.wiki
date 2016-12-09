@@ -29,29 +29,29 @@ Remember to use Read-Search-Ask if you get stuck. Try to pair program. Write you
 ##Solution
 
             function addTogether() {
-      var a = arguments[0]; var b = arguments[1];  
+              var a = arguments[0]; var b = arguments[1];  
    
-        //if two argument and both are numbers
-      if(arguments.length===2 && typeof(a)==='number' && typeof(b)==='number'){
-       //sum two arguments
-      return a + b;
-    
-    //if one argument and is number
-     } else if(arguments.length===1 && typeof(a)==='number'){
-        var c;
-        c = function(d){
+               //if two argument and both are numbers
+              if(arguments.length===2 && typeof(a)==='number' && typeof(b)==='number'){
 
-    //check if new argument is number
-          while(typeof(d)==='number'){
-          return a + c;
-          }
-        };
-          return b;
+              //sum two arguments
+                return a + b;
     
-      } else 
-    
-        return undefined;
-      }
+             //if one argument and is number
+             } else if(arguments.length===1 && typeof(a)==='number'){
+               var c;
+               c = function(d){
 
-    addTogether(2, 3);
+              //check if new argument is number
+              while(typeof(d)==='number'){
+                 return a + d;
+                }
+              };
+               return c;
+              } else 
+    
+             return undefined;
+            }
+
+            addTogether(2, 3);
 
