@@ -28,7 +28,7 @@ Remember to use Read-Search-Ask if you get stuck. Try to pair program. Write you
 3. If one argument, create a function that require another argument.
 ##Solution
 
-   function addTogether() {
+       function addTogether() {
       var a = arguments[0]; var b = arguments[1];  
    
         //if two argument and both are numbers
@@ -38,9 +38,11 @@ Remember to use Read-Search-Ask if you get stuck. Try to pair program. Write you
     
     //if one argument and is number
      } else if(arguments.length===1 && typeof(a)==='number'){
-    
-        b = function(c){
-          while(typeof(c)==='number'){
+        var c;
+        c = function(d){
+
+    //check if new argument is number
+          while(typeof(d)==='number'){
           return a + c;
           }
         };
