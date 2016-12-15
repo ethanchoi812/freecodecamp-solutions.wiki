@@ -31,26 +31,27 @@ Remember to use Read-Search-Ask if you get stuck. Try to pair program. Write you
     function telephoneCheck(str) {
         var digits = str.replace(/\D/g, "");
 
-        //non-digit, -brackets, whitespace and -dashes return false: /[^0-9-() ]/g
+        //string containing characters that are not digits, brackets, whitespaces and dashes to return false
       if (str.match(/[^0-9-() ]/g)) {
           return false;
     
       } else
-       // digits to be 10 or 11  
+       // test if length of digits to be 10 or 11
          if (digits.length < 10 || digits.length > 11){ 
            return false; 
      
         } else 
-       //for 11 numbers, 1st digit to be 1
+       //for 11 numbers, test if 1st digit is  1
           if (digits.length === 11 && str[0] !== "1"){
            return false;
     
         } else 
-         // if have brackets, brackets to be full
+         // if there are brackets, brackets to be complete with 3 digits between them
          if (str.search(/\(|\)/g) !== -1 && str.search(/\(\d{3}\)/g) === -1){    
            return false;
      
           } else {
+          //if all conditions are fulfilled, return true
           return true; 
           }
        }
