@@ -22,6 +22,8 @@ Remember to use Read-Search-Ask if you get stuck. Try to pair program. Write you
 
 [search()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/search)
 
+[match()](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/String/match)
+
 [If else statements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
 #Hints
 1. List out the conditions that string has to be tested for before it can be `true`.
